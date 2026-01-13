@@ -1,0 +1,3 @@
+def code()
+    true
+end
